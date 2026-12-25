@@ -149,41 +149,63 @@
     <section>
         <h2><span class="emoji">📋</span> Introducere</h2>
         <p>Această Politică de Confidențialitate descrie modul în care aplicația mobilă <strong>Dăunătorii  Livezii</strong> gestionează informațiile tale.</p>
-        <p>Aplicația este concepută pentru a funcționa <strong>offline</strong> și <strong>nu colectează, stochează sau solicită date personale identificabile (PII)</strong>.</p>
+        <p>Ghidul funcționează <strong>offline</strong>. Nu ai nevoie de cont, iar aplicația nu conține reclame și nici instrumente de analiză a utilizării. Noi, dezvoltatorii, <strong>nu primim și nu păstrăm date despre tine</strong>.</p>
+        <p>Două funcții opționale folosesc internetul: Expert AI și descărcarea de poze. Mai jos scrie ce date trimit și cui.</p>
     </section>
 
     <section>
-        <h2><span class="emoji">🔍</span> Informații colectate</h2>
-        <p>Nu solicităm nume, adrese de e-mail, numere de telefon, locație sau alte informații care ar putea identifica utilizatorii.</p>
+        <h2><span class="emoji">📱</span> Ce rămâne pe telefonul tău</h2>
         <ul>
             <li>
                 <span class="bullet">→</span>
-                <span><strong>Date de utilizare anonime:</strong> informații generale despre modul de utilizare (funcții accesate, tip dispozitiv, versiunea sistemului de operare). Complet anonime.</span>
+                <span><strong>Cheia API Groq:</strong> dacă folosești Expert AI, cheia introdusă de tine se salvează numai în spațiul aplicației de pe telefon.</span>
             </li>
             <li>
                 <span class="bullet">→</span>
-                <span><strong>Jurnale de erori:</strong> pot conține informații tehnice anonime pentru diagnosticarea problemelor și îmbunătățirea aplicației.</span>
+                <span><strong>Pozele descărcate:</strong> se salvează pe telefon, ca să le vezi și fără internet.</span>
+            </li>
+            <li>
+                <span class="bullet">→</span>
+                <span><strong>Conversația cu Expert AI:</strong> se păstrează doar cât timp aplicația este deschisă.</span>
             </li>
         </ul>
+        <p>Dacă ai activat copia de rezervă a telefonului, sistemul (Google sau Apple) poate include și datele aplicației, după setările tale.</p>
     </section>
 
     <section>
-        <h2><span class="emoji">⚙️</span> Cum utilizăm informațiile</h2>
+        <h2><span class="emoji">💬</span> Expert AI</h2>
+        <p>Expert AI funcționează numai dacă introduci propria cheie API Groq. Când trimiți o întrebare, aplicația trimite direct către serviciul <strong>Groq</strong> (api.groq.com), printr-o conexiune criptată:</p>
         <ul>
-            <li><span class="bullet">→</span><span>Îmbunătățirea funcționalității și stabilității aplicației</span></li>
-            <li><span class="bullet">→</span><span>Optimizarea experienței utilizatorului</span></li>
-            <li><span class="bullet">→</span><span>Corectarea erorilor și îmbunătățirea conținutului informativ</span></li>
+            <li>
+                <span class="bullet">→</span>
+                <span><strong>Textul întrebării:</strong> împreună cu mesajele recente din aceeași conversație.</span>
+            </li>
+            <li>
+                <span class="bullet">→</span>
+                <span><strong>Cheia ta API:</strong> necesară pentru ca Groq să accepte cererea.</span>
+            </li>
         </ul>
+        <p>Groq vede și adresa IP a conexiunii și prelucrează datele după termenii și <a href="https://groq.com/privacy-policy">politica sa de confidențialitate</a>. Nu scrie în întrebări date personale. Noi nu vedem întrebările și răspunsurile.</p>
+    </section>
+
+    <section>
+        <h2><span class="emoji">📷</span> Descărcarea de poze</h2>
+        <p>Când pornești descărcarea, aplicația cere poze după numele științific al dăunătorului de la servicii publice: GBIF, iNaturalist, Wikimedia Commons, EPPO și forestpests.eu, precum și de la site-urile care găzduiesc pozele găsite prin ele. Ca la orice pagină web, acestea văd adresa IP a conexiunii. Aplicația nu le trimite alte date despre tine.</p>
     </section>
 
     <section>
         <h2><span class="emoji">🤝</span> Partajarea informațiilor</h2>
-        <p>Deoarece aplicația nu colectează date personale, nu există informații personale care să fie partajate cu terți.</p>
+        <p>Nu vindem date și nu le folosim pentru publicitate. În afara celor două funcții de mai sus, aplicația nu trimite date către terți.</p>
+    </section>
+
+    <section>
+        <h2><span class="emoji">🗑️</span> Păstrarea și ștergerea datelor</h2>
+        <p>Poți șterge oricând cheia API din ecranul Expert AI și pozele descărcate din aplicație. Dezinstalarea aplicației șterge toate datele ei de pe telefon. Pentru datele ajunse la Groq, folosește setările contului tău Groq.</p>
     </section>
 
     <section>
         <h2><span class="emoji">🔒</span> Securitatea datelor</h2>
-        <p>Implementăm măsuri tehnice rezonabile pentru a proteja datele non-personale împotriva accesului neautorizat, pierderii sau modificării.</p>
+        <p>Conexiunea către Groq este criptată (HTTPS). Datele salvate pe telefon sunt în spațiul privat al aplicației.</p>
     </section>
 
     <section>
@@ -199,7 +221,7 @@
     <section>
         <h2><span class="emoji">📝</span> Modificări ale politicii</h2>
         <p>Putem actualiza periodic această politică. Orice modificare va fi publicată pe această pagină și, dacă este necesar, notificată în aplicație.</p>
-        <p class="update">Ultima actualizare: februarie 2026</p>
+        <p class="update">Ultima actualizare: 25 decembrie 2026</p>
     </section>
 
     <section>
